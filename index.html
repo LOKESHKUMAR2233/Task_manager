@@ -1,0 +1,49 @@
+
+<DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📋Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <center>
+
+    <div class="container">
+        <h1>📋 Task Manager</h1>
+
+        <div class="task-input">
+            <input type="text" id="taskInput" placeholder="Enter a task">
+            <input type="text" placeholder="Enter Description">
+            <button onclick="addTask()">Add Task</button>
+        </div>
+
+        <ul id="taskList"></ul>
+    </div>
+
+        <div class="task-list">
+            <div class="task-card">
+                <h3>Design Homepage</h3>
+                <p>Create the homepage UI for the website.</p>
+                <span class="pending">Pending</span>
+            </div>
+
+            <div class="task-card">
+                <h3>Develop Backend API</h3>
+                <p>Create REST API using Node.js and Express.</p>
+                <span class="progress">In Progress</span>
+            </div>
+
+            <div class="task-card">
+                <h3>Database Setup</h3>
+                <p>Configure MongoDB database connection.</p>
+                <span class="completed">Completed</span>
+            </div>
+        </div>
+    </div>
+    </center>
+    <script src="script.js"></script>
+
+</body>
+</html>
